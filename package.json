@@ -1,0 +1,22 @@
+{
+  "name": "ntransliteracija-firefox",
+  "version": "0.4.1",
+  "description": "НТранслитерација - Из латинице у Ћирилицу: додатак за Firefox који пресловљава српски текст између латинице и ћирилице.",
+  "author": "Никола Томић (https://ntransliterate.dzoni.net/)",
+  "homepage": "https://ntransliterate.dzoni.net/",
+  "license": "Unlicense",
+  "type": "module",
+  "private": true,
+  "exports": "./core/index.js",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "build": "node scripts/build.mjs",
+    "package": "node scripts/package.mjs",
+    "store:privacy": "node scripts/privacy-page.mjs",
+    "test:browser": "node test/browser/run.mjs",
+    "test:click": "node test/browser/real-click.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}

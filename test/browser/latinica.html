@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <title>Vesti dana – Probni portal</title>
+</head>
+<body>
+  <nav>
+    <a id="nav-home" href="/">Naslovna</a>
+    <a id="nav-news" href="/vesti">Vesti</a>
+    <a id="nav-en" href="/en">Read more</a>
+  </nav>
+  <h1 id="headline">Ljubitelji knjige i džeza okupili su se u Beogradu</h1>
+  <p id="lead">Na <b>Međunarodnom sajmu knjiga</b> predstavljeno je više od <a href="#">hiljadu novih naslova</a>, a posetioci su mogli da kupe i novi iPhone 15 Plus.</p>
+  <p id="exceptions">Injekcija, konjunkcija i Tanjug; nadživeti, odžak i kanjon.</p>
+  <p id="english">We use cookies to improve your experience on our site.</p>
+  <p id="quote">Pesma „Let it be“ je objavljena 1970. godine, a čuje se i na www.primer.rs.</p>
+  <p id="marked">Na francuskom se kaže <span id="fr" lang="fr">bonjour madame</span>, a kod nas dobar dan.</p>
+  <p id="cyr">Ово је већ ћирилица.</p>
+  <pre id="pre">const poruka = "zdravo";</pre>
+  <p>Naredba <code id="code">npm install</code> instalira pakete.</p>
+  <p id="notranslate" class="notranslate">Ovo se ne dira.</p>
+  <form>
+    <input id="search" type="text" placeholder="Pretraga sajta" value="moj unos">
+    <input id="submit" type="submit" value="Pošalji">
+    <textarea id="area">Tekst koji korisnik piše.</textarea>
+    <img id="img" alt="Fotografija sa sajma" title="Kliknite za uvećanje" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=">
+  </form>
+  <div id="editable" contenteditable="true">Ovo polje korisnik uređuje.</div>
+  <!-- A menu written without spaces between the links, as on many sites. -->
+  <div id="menu"><a href="/">Naslovna</a><a href="/vesti">Vesti</a><a href="/kultura">Kultura</a><a href="/sport">Sport</a></div>
+  <div id="menu-en"><a href="/en">Home</a><a href="/en/news">News</a><a href="/en/about">About us</a></div>
+  <!-- A word drawn letter by letter. -->
+  <p id="letters"><span>R</span><span>e</span><span>a</span><span>d</span> more about our company</p>
+  <div id="dynamic"></div>
+  <div id="shadow-host"></div>
+  <script>
+    document.getElementById('shadow-host').attachShadow({ mode: 'open' }).innerHTML =
+      '<p id="in-shadow">Tekst u senci stranice.</p>';
+    window.poruka = 'Skripta se ne dira';
+  </script>
+</body>
+</html>

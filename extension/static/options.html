@@ -1,0 +1,238 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Подешавања</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --page: #f4f6f9;
+      --card: #ffffff;
+      --text: #1b2430;
+      --muted: #5b6676;
+      --line: #dfe4ec;
+      --accent: #0c4076;
+      --accent-text: #ffffff;
+      --track: #b9c1cd;
+      --danger: #b3261e;
+      --hint: #e4edf8;
+      --hint-line: #b4c9e3;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --page: #14181f;
+        --card: #1d232d;
+        --text: #e8ecf2;
+        --muted: #a3adbb;
+        --line: #303947;
+        --accent: #7fb2ee;
+        --accent-text: #0b1a2c;
+        --track: #566070;
+        --danger: #f2a39d;
+        --hint: #24364c;
+        --hint-line: #3d5878;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 48px;
+      background: var(--page);
+      color: var(--text);
+      font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    main { max-width: 640px; margin: 0 auto; }
+    header { display: flex; align-items: flex-start; gap: 14px; margin-bottom: 24px; }
+    header img { width: 48px; height: 48px; border-radius: 10px; }
+    h1 { margin: 0; font-size: 20px; line-height: 1.3; font-weight: 650; }
+    header p { margin: 2px 0 0; color: var(--muted); }
+    header .name { flex: 1; min-width: 0; }
+    .language { flex: none; display: flex; flex-direction: column; align-items: flex-end; gap: 9px; }
+    .languages {
+      position: relative;
+      display: flex;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    .languages button { border: 0; border-radius: 0; padding: 6px 12px; color: var(--muted); }
+    .languages button + button { border-left: 1px solid var(--line); }
+    .languages button[aria-pressed="true"] { background: var(--accent); color: var(--accent-text); }
+    /* The note under the language switch: a small bubble that points at the
+       button of the other language and says the page can be read in it too. */
+    button.language-hint {
+      position: relative;
+      padding: 4px 10px;
+      border: 1px solid var(--hint-line);
+      border-radius: 8px;
+      background: var(--hint);
+      color: var(--text);
+      font-size: 13px;
+      line-height: 1.4;
+    }
+    button.language-hint::before {
+      content: "";
+      position: absolute;
+      top: -5px;
+      right: calc(var(--pointer, 40px) - 4px);
+      width: 8px;
+      height: 8px;
+      background: var(--hint);
+      border-left: 1px solid var(--hint-line);
+      border-top: 1px solid var(--hint-line);
+      transform: rotate(45deg);
+    }
+    @media (max-width: 480px) {
+      /* The language switch moves to a line of its own, under the name. */
+      header { flex-wrap: wrap; }
+      .language { flex-basis: 100%; }
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      margin: 0 0 14px;
+      font-size: 13px;
+      font-weight: 650;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    h3 { margin: 0 0 6px; font-size: 15px; font-weight: 600; }
+    .switch { display: flex; gap: 14px; align-items: flex-start; cursor: pointer; }
+    .switch input {
+      appearance: none;
+      flex: none;
+      width: 40px;
+      height: 24px;
+      margin: 0;
+      border-radius: 12px;
+      background: var(--track);
+      position: relative;
+      cursor: pointer;
+      transition: background 0.15s;
+    }
+    .switch input::after {
+      content: "";
+      position: absolute;
+      top: 3px;
+      left: 3px;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: #ffffff;
+      transition: transform 0.15s;
+    }
+    .switch input:checked { background: var(--accent); }
+    .switch input:checked::after { transform: translateX(16px); }
+    .switch input:focus-visible, button:focus-visible, a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+    .switch strong { display: block; font-weight: 600; }
+    .help { display: block; margin: 4px 0 0; color: var(--muted); font-size: 14px; }
+    .block { margin-top: 20px; padding-top: 18px; border-top: 1px solid var(--line); }
+    button {
+      font: inherit;
+      font-size: 14px;
+      padding: 6px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--line);
+      background: transparent;
+      color: var(--text);
+      cursor: pointer;
+    }
+    button:hover { border-color: var(--accent); }
+    button.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-text); }
+    .actions { margin-top: 12px; }
+    ul { list-style: none; margin: 8px 0 0; padding: 0; }
+    li {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 8px 0;
+      border-top: 1px solid var(--line);
+    }
+    li:first-child { border-top: 0; }
+    li .site { flex: 1; min-width: 0; overflow-wrap: anywhere; font-weight: 500; }
+    li .script { color: var(--muted); font-size: 14px; }
+    .empty { color: var(--muted); font-size: 14px; margin: 4px 0 0; }
+    footer { margin-top: 24px; color: var(--muted); font-size: 14px; text-align: center; }
+    footer a { color: var(--accent); }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <img src="icons/logo-96.png" alt="">
+      <div class="name">
+        <h1 data-i18n="extensionShortName"></h1>
+        <p data-i18n="optionsTitle"></p>
+      </div>
+      <div class="language">
+        <div class="languages" role="group" id="languages">
+          <button type="button" data-language="sr" lang="sr" title="Прикажи подешавања на српском">Српски</button>
+          <button type="button" data-language="en" lang="en" title="Show the settings in English">English</button>
+        </div>
+        <button type="button" class="language-hint" id="languageHint"></button>
+      </div>
+    </header>
+
+    <section>
+      <h2 data-i18n="sectionConversion"></h2>
+      <label class="switch">
+        <input type="checkbox" role="switch" id="keepForeign">
+        <span>
+          <strong data-i18n="keepForeignLabel"></strong>
+          <span class="help" data-i18n="keepForeignHelp"></span>
+        </span>
+      </label>
+    </section>
+
+    <section>
+      <h2 data-i18n="sectionSites"></h2>
+      <label class="switch">
+        <input type="checkbox" role="switch" id="rememberSites">
+        <span>
+          <strong data-i18n="rememberLabel"></strong>
+          <span class="help" data-i18n="rememberHelp"></span>
+        </span>
+      </label>
+
+      <div class="block">
+        <h3 data-i18n="sitesTitle"></h3>
+        <p class="empty" id="sitesEmpty" data-i18n="sitesEmpty"></p>
+        <ul id="sites"></ul>
+      </div>
+
+      <div class="block" id="declinedBlock" hidden>
+        <h3 data-i18n="declinedTitle"></h3>
+        <p class="help" data-i18n="declinedHelp"></p>
+        <ul id="declined"></ul>
+      </div>
+
+      <div class="block">
+        <h3 data-i18n="allSitesTitle"></h3>
+        <p class="help" id="allSitesText"></p>
+        <div class="actions">
+          <button type="button" id="allSitesButton"></button>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <span data-i18n="authorLabel"></span>:
+      <a href="https://ntransliterate.dzoni.net/" target="_blank" rel="noopener" data-i18n="authorName"></a>
+      · <a href="https://ntransliterate.dzoni.net/" target="_blank" rel="noopener">ntransliterate.dzoni.net</a>
+      · <span data-i18n="versionLabel"></span> <span id="version"></span>
+    </footer>
+  </main>
+  <script src="options.js"></script>
+</body>
+</html>

@@ -1,0 +1,110 @@
+{
+  "extensionName": {
+    "message": "NTransliteracija - Serbian Latin to Cyrillic"
+  },
+  "extensionShortName": {
+    "message": "NTransliteracija"
+  },
+  "extensionDescription": {
+    "message": "Converts Serbian text between Latin and Cyrillic: the whole page or just the selected text. Detects the script automatically."
+  },
+  "actionTitle": {
+    "message": "Transliterate the whole page (click again to restore)"
+  },
+  "menuPage": {
+    "message": "Transliterate the whole page / restore the original"
+  },
+  "menuSelection": {
+    "message": "Transliterate the selected text"
+  },
+  "menuWebApp": {
+    "message": "NTransliterate Web App"
+  },
+  "menuOptions": {
+    "message": "Settings"
+  },
+  "commandPage": {
+    "message": "Transliterate the whole page or restore the original"
+  },
+  "commandSelection": {
+    "message": "Transliterate the selected text"
+  },
+  "unavailable": {
+    "message": "This page cannot be transliterated."
+  },
+  "optionsTitle": {
+    "message": "Settings"
+  },
+  "sectionConversion": {
+    "message": "Converting to Cyrillic"
+  },
+  "keepForeignLabel": {
+    "message": "Recognise English and other foreign words"
+  },
+  "keepForeignHelp": {
+    "message": "English text, product names and other foreign words stay in Latin script. Turn this off to convert everything, letter by letter (q, w, x and y have no Cyrillic counterpart and stay as they are). Web and email addresses are left alone either way."
+  },
+  "sectionSites": {
+    "message": "Remembering the script for a site"
+  },
+  "rememberLabel": {
+    "message": "Remember the script for a site when I convert the whole page"
+  },
+  "rememberHelp": {
+    "message": "From then on the site shows up in the chosen script by itself, on all of its pages. Clicking the button again restores the original and the site is no longer remembered. The first time you convert a whole page on a site, the browser asks for permission for the extension to work on that site."
+  },
+  "allSitesTitle": {
+    "message": "Permission for all sites"
+  },
+  "allSitesHelp": {
+    "message": "If you do not want the browser to ask for each site separately, you can give permission for all sites at once."
+  },
+  "allSitesGranted": {
+    "message": "Permission for all sites is given, so the browser no longer asks for each site separately. If you withdraw it, all remembered sites are forgotten too."
+  },
+  "allSitesGrant": {
+    "message": "Allow on all sites"
+  },
+  "allSitesRevoke": {
+    "message": "Withdraw permission"
+  },
+  "sitesTitle": {
+    "message": "Remembered sites"
+  },
+  "sitesEmpty": {
+    "message": "No sites are remembered yet."
+  },
+  "scriptCyrillic": {
+    "message": "Cyrillic"
+  },
+  "scriptLatin": {
+    "message": "Latin"
+  },
+  "forget": {
+    "message": "Forget"
+  },
+  "declinedTitle": {
+    "message": "Sites where permission was refused"
+  },
+  "declinedHelp": {
+    "message": "The extension no longer asks for these sites."
+  },
+  "askAgain": {
+    "message": "Ask again"
+  },
+  "authorLabel": {
+    "message": "Author"
+  },
+  "authorName": {
+    "message": "Nikola Tomić"
+  },
+  "versionLabel": {
+    "message": "Version"
+  },
+  "languageLabel": {
+    "message": "Language"
+  },
+  "otherLanguageHint": {
+    "message": "Подешавања су доступна и на српском"
+  }
+}
