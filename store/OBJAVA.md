@@ -59,14 +59,14 @@
 | Description | текст из одељка „Опис“ одоздо, за сваки језик свој |
 | This add-on is experimental | не означавати |
 | This add-on requires payment… | не означавати |
-| Firefox categories | **Language Support** (ако је нема, најближа је **Other**) |
+| Categories | **Language Support** (може до три категорије; ова је довољна) |
 | Support email | адреса на коју корисници могу да пишу; види се јавно, па може и да остане празно |
 | Support website | `https://github.com/JohnnyNT/NTransliteracija-Firefox/issues` |
 | License | **The Unlicense** ако је на листи; ако није, **Custom** и у поље налепити цео текст из фајла `LICENSE` |
 | This add-on has a privacy policy | није обавезно, јер додатак ништа не шаље са рачунара. Ако желиш да је корисници ипак виде, означи и налепи текст из `PRIVATNOST.md` (сајт тражи текст, не адресу). |
 | Notes for Reviewers | текст из одељка „Напомена за прегледаче“ одоздо |
 
-Српски и енглески текст уносе се одвојено: поред поља стоји избор језика.
+Основни језик додатка је српски, па се при слању уписује српски опис. Енглески опис се додаје после слања, на страни за уређивање додатка (**Edit Product Page**), где свако поље има избор језика.
 
 ### 5. Слање
 
@@ -95,58 +95,70 @@
 
 ## Опис
 
+Поље за опис на сајту прима једноставан Markdown: подебљан текст, листе и везе, али не и наслове. Зато су наслови одељака подебљани редови. Први пасус има најважније у мање од 250 знакова, како сајт препоручује; укупна дужина није ограничена.
+
 ### Српски
 
 ```
-НТранслитерација пресловљава српски текст на веб-странама са латинице на ћирилицу и обрнуто. Довољан је један клик.
+**НТранслитерација** пресловљава српски текст на веб-странама са латинице на ћирилицу и обрнуто, једним кликом: целу страну или само означени текст. Памти сајт, енглеске речи оставља на миру и ништа не шаље на интернет.
 
-ШТА РАДИ
-• Цела страна: клик на дугме додатка (или Alt+Shift+L) и цела страна је у другом писму. Још један клик враћа оригинал.
-• Само део текста: означите текст, десни клик, „Преслови означени текст“ (или Alt+Shift+O). Ради и у пољима у која сами куцате.
-• Сам препознаје писмо: латиницу пребацује у ћирилицу, а ћирилицу у латиницу.
-• Памти сајт: када пресловите целу страну, тај сајт се убудуће сам приказује у изабраном писму, на свим својим странама.
-• Не квари оно што није српски: енглеске реченице и речи, веб-адресе, имејл адресе, мерне јединице и римски бројеви остају какви јесу. Ко жели да се пресловљава баш све, то може да укључи у подешавањима.
-• Зна за изузетке: „инјекција“, „конјункција“, „Танјуг“, „надживети“ и сличне речи пресловљава исправно.
-• Не дира поља у која куцате ни програмски кôд на странама.
+**Шта ради**
 
-ПРИВАТНОСТ
+- **Цела страна:** клик на дугме додатка (или Alt+Shift+L) и цела страна је у другом писму. Још један клик враћа оригинал.
+- **Само део текста:** означите текст, десни клик, „Преслови означени текст“ (или Alt+Shift+O). Ради и у пољима у која сами куцате.
+- **Сам препознаје писмо:** латиницу пребацује у ћирилицу, а ћирилицу у латиницу.
+- **Памти сајт:** када пресловите целу страну, тај сајт се убудуће сам приказује у изабраном писму, на свим својим странама.
+- **Не квари оно што није српски:** енглеске реченице и речи, веб-адресе, имејл адресе, мерне јединице и римски бројеви остају какви јесу. Ко жели да се пресловљава баш све, то може да укључи у подешавањима.
+- **Зна за изузетке:** „инјекција“, „конјункција“, „Танјуг“, „надживети“ и сличне речи пресловљава исправно.
+- Не дира поља у која куцате ни програмски кôд на странама.
+
+**Приватност**
+
 Све се ради у вашем прегледачу. Додатак ништа не шаље на интернет и не прикупља податке. Нема налога, огласа ни праћења. Дозволу за сајт Firefox тражи тек када први пут пресловите целу страну на њему, и само за тај сајт.
 
-ПОДЕШАВАЊА
+**Подешавања**
+
 Подешавања су на српском, а једним кликом могу да се пребаце на енглески. Тамо можете да искључите препознавање страних речи, да искључите памћење сајтова и да видите и уклоните запамћене сајтове.
 
-ШТА ТРЕБА ЗНАТИ
+**Шта треба знати**
+
 Додатак нема речник свих имена на свету, па се понеко страно име преслови слово по слово. Текст писан без квачица („sta“ уместо „šta“) остаје без њих.
 
-БЕСПЛАТНО И СЛОБОДНО
-Додатак је бесплатан, а програмски кôд је јавно власништво. Аутор је Никола Томић. Постоји и веб апликација: https://ntransliterate.dzoni.net/
+**Бесплатно и слободно**
+
+Додатак је бесплатан, а програмски кôд је јавно власништво. Аутор је Никола Томић. Постоји и веб апликација: [ntransliterate.dzoni.net](https://ntransliterate.dzoni.net/)
 ```
 
 ### Енглески
 
 ```
-NTransliteracija converts Serbian text on web pages from Latin to Cyrillic script and back. One click is enough.
+**NTransliteracija** converts Serbian text on web pages from Latin to Cyrillic script and back, in one click: the whole page or just the text you select. It remembers sites, leaves English words alone and sends nothing to the internet.
 
-WHAT IT DOES
-• The whole page: click the extension's button (or press Alt+Shift+L) and the whole page is in the other script. Click again to restore the original.
-• Only a part of the text: select it, right-click, "Transliterate the selected text" (or press Alt+Shift+O). This also works in the fields you type in.
-• Detects the script by itself: Latin becomes Cyrillic, and Cyrillic becomes Latin.
-• Remembers a site: once you convert a whole page, that site shows up in the chosen script by itself from then on, on all of its pages.
-• Leaves alone what is not Serbian: English sentences and words, web and email addresses, units and Roman numerals stay as they are. If you want everything converted, you can turn that on in the settings.
-• Knows the exceptions: words such as "injekcija", "konjunkcija", "Tanjug" and "nadživeti" are converted correctly.
-• Does not touch the fields you type in or program code on pages.
+**What it does**
 
-PRIVACY
+- **The whole page:** click the extension's button (or press Alt+Shift+L) and the whole page is in the other script. Click again to restore the original.
+- **Only a part of the text:** select it, right-click, "Transliterate the selected text" (or press Alt+Shift+O). This also works in the fields you type in.
+- **Detects the script by itself:** Latin becomes Cyrillic, and Cyrillic becomes Latin.
+- **Remembers a site:** once you convert a whole page, that site shows up in the chosen script by itself from then on, on all of its pages.
+- **Leaves alone what is not Serbian:** English sentences and words, web and email addresses, units and Roman numerals stay as they are. If you want everything converted, you can turn that on in the settings.
+- **Knows the exceptions:** words such as "injekcija", "konjunkcija", "Tanjug" and "nadživeti" are converted correctly.
+- Does not touch the fields you type in or program code on pages.
+
+**Privacy**
+
 Everything happens in your browser. The extension sends nothing to the internet and collects no data. There are no accounts, ads or tracking. Firefox asks for permission for a site only the first time you convert a whole page on it, and only for that site.
 
-SETTINGS
+**Settings**
+
 The settings page is in Serbian and can be switched to English with one click. There you can turn off the recognition of foreign words, turn off remembering sites, and see and remove the remembered sites.
 
-GOOD TO KNOW
+**Good to know**
+
 The extension has no dictionary of every name in the world, so some foreign names are converted letter by letter. Text written without diacritics ("sta" instead of "šta") stays without them.
 
-FREE AND OPEN
-The extension is free and its code is in the public domain. The author is Nikola Tomić. There is also a web app: https://ntransliterate.dzoni.net/
+**Free and open**
+
+The extension is free and its code is in the public domain. The author is Nikola Tomić. There is also a web app: [ntransliterate.dzoni.net](https://ntransliterate.dzoni.net/)
 ```
 
 ## Напомена за прегледаче
