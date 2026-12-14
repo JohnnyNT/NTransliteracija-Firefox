@@ -77,7 +77,7 @@ Firefox нове додатке држи у менију иза иконице �
 
 ## Ако нешто не ради
 
-Ако наиђете на грешку или на реч која се погрешно пресловљава, јавите ми [овде на GitHub-у](https://github.com/JohnnyNT/NTransliteracija-Firefox/issues). Најлакше ћу је исправити ако напишете и на ком сајту се појавила.
+Ако наиђете на грешку или на реч која се погрешно пресловљава, јавите ми [овде на GitHub-у](https://github.com/dzonit/NTransliteracija-Firefox/issues). Најлакше ћу је исправити ако напишете и на ком сајту се појавила.
 
 ## Лиценца
 
@@ -91,7 +91,7 @@ Firefox нове додатке држи у менију иза иконице �
 
 ## Chrome
 
-Исти додатак постоји и за Google Chrome: [NTransliteracija-Chrome](https://github.com/JohnnyNT/NTransliteracija-Chrome).
+Исти додатак постоји и за Google Chrome: [NTransliteracija-Chrome](https://github.com/dzonit/NTransliteracija-Chrome).
 
 Никола Томић
 

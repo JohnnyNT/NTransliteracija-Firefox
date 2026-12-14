@@ -8,7 +8,7 @@
 2. **Додатак за Firefox** (`extension/`) – цела страна или означени текст, памћење писма за сајт, страна са подешавањима.
 3. **Материјал за addons.mozilla.org** (`store/`) – слике, текстови и упутство за објаву.
 
-Додатак за Chrome је у посебном репозиторијуму, [NTransliteracija-Chrome](https://github.com/JohnnyNT/NTransliteracija-Chrome). Овај је настао од њега, а разлике су описане ниже, у одељку „Шта је другачије него у Chrome-у“.
+Додатак за Chrome је у посебном репозиторијуму, [NTransliteracija-Chrome](https://github.com/dzonit/NTransliteracija-Chrome). Овај је настао од њега, а разлике су описане ниже, у одељку „Шта је другачије него у Chrome-у“.
 
 ## Прављење додатка
 

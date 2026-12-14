@@ -61,7 +61,7 @@
 | This add-on requires payment… | не означавати |
 | Categories | **Language Support** (може до три категорије; ова је довољна) |
 | Support email | адреса на коју корисници могу да пишу; види се јавно, па може и да остане празно |
-| Support website | `https://github.com/JohnnyNT/NTransliteracija-Firefox/issues` |
+| Support website | `https://github.com/dzonit/NTransliteracija-Firefox/issues` |
 | License | **The Unlicense** ако је на листи; ако није, **Custom** и у поље налепити цео текст из фајла `LICENSE` |
 | This add-on has a privacy policy | није обавезно, јер додатак ништа не шаље са рачунара. Ако желиш да је корисници ипак виде, означи и налепи текст из `PRIVATNOST.md` (сајт тражи текст, не адресу). |
 | Notes for Reviewers | текст из одељка „Напомена за прегледаче“ одоздо |
@@ -176,5 +176,5 @@ localStorage: the background script keeps a small copy of the extension's own se
 
 Source code: the four scripts are bundled with esbuild, not minified. BUILD.md in the source package has the build steps: "npm ci" and "npm run build" produce dist/firefox/, identical to the uploaded package. Built with Node.js 22 on Ubuntu 24.04 x86-64; esbuild is the only dependency, pinned in package-lock.json.
 
-The extension is also available for Chrome. The code is in the public domain (The Unlicense): https://github.com/JohnnyNT/NTransliteracija-Firefox
+The extension is also available for Chrome. The code is in the public domain (The Unlicense): https://github.com/dzonit/NTransliteracija-Firefox
 ```
