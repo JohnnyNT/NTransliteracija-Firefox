@@ -8,6 +8,8 @@
 
 Ако вам треба само да пресловите неки текст, а не цео сајт, имам и веб верзију: [ntransliterate.dzoni.net](https://ntransliterate.dzoni.net/).
 
+НТранслитерација је описана и на сајту [Ћирилично](https://cirilicno.com/ntransliteracija/), где је и [регистар других алата за пресловљавање](https://cirilicno.com/kategorija/preslovljavanje-cirilica-latinica/), ћириличних фонтова и тастатура.
+
 ## Шта уме
 
 - Пресловљава целу страну. Писмо препозна сам: латиницу пребаци у ћирилицу, а ћирилицу у латиницу.
@@ -97,4 +99,4 @@ Firefox нове додатке држи у менију иза иконице �
 
 ## In English
 
-NTransliteracija is a Firefox extension that switches Serbian text on web pages from Latin to Cyrillic script and back, for the whole page or just the text you select. It can remember the script you picked for a site, it leaves English text and names alone, and it sends nothing to the internet. The settings are in Serbian with an English switch. The code is in the public domain ([The Unlicense](LICENSE)). The privacy statement, in Serbian and English, is in [PRIVATNOST.md](PRIVATNOST.md). There is also a web version at [ntransliterate.dzoni.net](https://ntransliterate.dzoni.net/).
+NTransliteracija is a Firefox extension that switches Serbian text on web pages from Latin to Cyrillic script and back, for the whole page or just the text you select. It can remember the script you picked for a site, it leaves English text and names alone, and it sends nothing to the internet. The settings are in Serbian with an English switch. The code is in the public domain ([The Unlicense](LICENSE)). The privacy statement, in Serbian and English, is in [PRIVATNOST.md](PRIVATNOST.md). There is also a web version at [ntransliterate.dzoni.net](https://ntransliterate.dzoni.net/). The extension is also described on [cirilicno.com](https://cirilicno.com/ntransliteracija/), a register of tools for using Serbian Cyrillic.
